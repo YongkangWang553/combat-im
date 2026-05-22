@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light;
+  --wx-bg: #dcdcdc;
+  --wx-panel: #f7f7f7;
+  --wx-chat: #f2f2f2;
+  --wx-text: #1f1f1f;
+  --wx-muted: #7d7d7d;
+  --wx-border: #e1e1e1;
+  --wx-green: #07c160;
+  --wx-green-strong: #06ad56;
+  --wx-bubble-in: #ffffff;
+  --wx-bubble-out: #95ec69;
+  --wx-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+  --wx-radius: 8px;
+}

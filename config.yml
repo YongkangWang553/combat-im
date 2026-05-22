@@ -1,0 +1,42 @@
+server:
+  gateway:
+    name: gateway
+    host: 0.0.0.0
+    port: :8081
+    ws_path: /ws
+    heartbeat_timeout: 60
+    jwt_secret: your-jwt-secret-key-change-in-production
+
+mysql:
+  host: syduck.cloud
+  port: 9000
+  user: root
+  password: "Aa123456"
+  database: im_chat
+  max_open_conns: 100
+  max_idle_conns: 10
+  max_conn_lifetime: 30 # 单位是分钟
+
+mongodb:
+  uri: mongodb://syduck.cloud:9003
+  database: "im_chat"
+  max_pool_size: 100
+  username: "root"
+  password: "Aa123456"
+
+redis:
+  addr: syduck.cloud:9001
+  password: "Aa123456"
+  db: 1
+  pool_size: 100
+
+kafka:
+  brokers:
+    - syduck.cloud:9012
+  topics:
+    single: msg.single
+    group: msg.group
+  consumer_group: push-service
+
+snowflake:
+  node_id: 1
